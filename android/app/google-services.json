@@ -1,0 +1,287 @@
+{
+  "project_info": {
+    "project_number": "732727949858",
+    "firebase_url": "https://savemom-starter-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "savemom-starter",
+    "storage_bucket": "savemom-starter.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:732727949858:android:9dd89ed9988147e2fca87b",
+        "android_client_info": {
+          "package_name": "com.example.savemom"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "732727949858-bs35io725l2dk5qrvirr698456nrrps4.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.savemom",
+            "certificate_hash": "ac8342ea72537a501531a6d9f9fc1864dd508823"
+          }
+        },
+        {
+          "client_id": "732727949858-vv89umjvup00b0ceqonb8hrhs89jluj0.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.savemom",
+            "certificate_hash": "d5b548bb3507b8cef28ab69976aa108fb75b12b0"
+          }
+        },
+        {
+          "client_id": "732727949858-0ir3cvtj61lrtve5cp65lmgm21nau1to.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAB0p1_lNt_zqmyn1Jq6GWERFLyqKK3B7c"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "732727949858-0ir3cvtj61lrtve5cp65lmgm21nau1to.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "732727949858-ap5jb2plpcg8b7m0a4vjdsbeta7h5bts.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.savemom"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:732727949858:android:734b0d3cb4059950fca87b",
+        "android_client_info": {
+          "package_name": "com.savemom.allobaby"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "732727949858-0ir3cvtj61lrtve5cp65lmgm21nau1to.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAB0p1_lNt_zqmyn1Jq6GWERFLyqKK3B7c"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "732727949858-0ir3cvtj61lrtve5cp65lmgm21nau1to.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "732727949858-ap5jb2plpcg8b7m0a4vjdsbeta7h5bts.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.savemom"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:732727949858:android:37c5f206231dc515fca87b",
+        "android_client_info": {
+          "package_name": "com.savemom.allodoc"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "732727949858-c0mmm4b2apldhahmj4u5i17uimskjhcg.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.savemom.allodoc",
+            "certificate_hash": "d5b548bb3507b8cef28ab69976aa108fb75b12b0"
+          }
+        },
+        {
+          "client_id": "732727949858-0ir3cvtj61lrtve5cp65lmgm21nau1to.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAB0p1_lNt_zqmyn1Jq6GWERFLyqKK3B7c"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "732727949858-0ir3cvtj61lrtve5cp65lmgm21nau1to.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "732727949858-ap5jb2plpcg8b7m0a4vjdsbeta7h5bts.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.savemom"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:732727949858:android:15e5d814aeaa5dfbfca87b",
+        "android_client_info": {
+          "package_name": "com.savemom.allogate"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "732727949858-0ir3cvtj61lrtve5cp65lmgm21nau1to.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAB0p1_lNt_zqmyn1Jq6GWERFLyqKK3B7c"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "732727949858-0ir3cvtj61lrtve5cp65lmgm21nau1to.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "732727949858-ap5jb2plpcg8b7m0a4vjdsbeta7h5bts.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.savemom"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:732727949858:android:43a4f0783f461eb0fca87b",
+        "android_client_info": {
+          "package_name": "com.savemom.allolab"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "732727949858-0ir3cvtj61lrtve5cp65lmgm21nau1to.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAB0p1_lNt_zqmyn1Jq6GWERFLyqKK3B7c"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "732727949858-0ir3cvtj61lrtve5cp65lmgm21nau1to.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "732727949858-ap5jb2plpcg8b7m0a4vjdsbeta7h5bts.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.savemom"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:732727949858:android:71cbdec12b8904eafca87b",
+        "android_client_info": {
+          "package_name": "com.savemom.nurseapp"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "732727949858-0ir3cvtj61lrtve5cp65lmgm21nau1to.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAB0p1_lNt_zqmyn1Jq6GWERFLyqKK3B7c"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "732727949858-0ir3cvtj61lrtve5cp65lmgm21nau1to.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "732727949858-ap5jb2plpcg8b7m0a4vjdsbeta7h5bts.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.savemom"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:732727949858:android:ad7655bc5f966d3cfca87b",
+        "android_client_info": {
+          "package_name": "com.savemom.starteradmin"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "732727949858-0ir3cvtj61lrtve5cp65lmgm21nau1to.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAB0p1_lNt_zqmyn1Jq6GWERFLyqKK3B7c"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "732727949858-0ir3cvtj61lrtve5cp65lmgm21nau1to.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "732727949858-ap5jb2plpcg8b7m0a4vjdsbeta7h5bts.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.savemom"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
